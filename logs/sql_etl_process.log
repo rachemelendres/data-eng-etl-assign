@@ -1,0 +1,17 @@
+2025-08-14 05:25:11,142 - INFO - Starting ETL process for customer purchase analysis
+2025-08-14 05:25:11,142 - INFO - Starting data extraction...
+2025-08-14 05:25:11,143 - INFO - Connecting to database...
+2025-08-14 05:25:11,143 - INFO - Database connection established successfully
+2025-08-14 05:25:11,143 - INFO - Query parameters - Age range: 18 to 35
+2025-08-14 05:25:11,143 - INFO - Executing customer purchase query...
+2025-08-14 05:25:11,146 - INFO - Query executed successfully - Retrieved 70 records
+2025-08-14 05:25:11,146 - INFO - Data extraction completed successfully
+2025-08-14 05:25:11,146 - INFO - Starting data loading to CSV...
+2025-08-14 05:25:11,146 - INFO - Output directory found: output
+2025-08-14 05:25:11,146 - INFO - Writing 70 records to output/sql_solution.csv...
+2025-08-14 05:25:11,146 - INFO - CSV headers written: ['Customer', 'Age', 'Item', 'Quantity']
+2025-08-14 05:25:11,147 - INFO - CSV export completed successfully
+2025-08-14 05:25:11,147 - INFO - Output file: output/sql_solution.csv
+2025-08-14 05:25:11,147 - INFO - File size: 798 bytes
+2025-08-14 05:25:11,147 - INFO - Records exported: 70
+2025-08-14 05:25:11,147 - INFO - ETL process completed successfully in 0.00 seconds

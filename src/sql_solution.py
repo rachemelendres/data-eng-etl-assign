@@ -10,7 +10,7 @@ logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s - %(levelname)s - %(message)s",
     handlers=[
-        logging.FileHandler("sql_etl_process.log"),
+        logging.FileHandler("logs/sql_etl_process.log"),
         logging.StreamHandler(sys.stdout),
     ],
 )
